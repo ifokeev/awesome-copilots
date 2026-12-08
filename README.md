@@ -204,6 +204,16 @@ A curated list of AI copilots and assistants across different domains. These too
   * Simplifies Figma API responses for better AI accuracy
   * Open source (MIT, 3.7k+ stars)
 
+
+### Payments & Agent Commerce
+
+* [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers & OpenAPI 3.0.3 for AI agents
+  * Free keyless hosted Docs MCP (`https://imbawallet.com/mcp/docs` / `npx -y @imba_wallet/agent-mcp-docs@0.1.5`)
+  * Ed25519 prepaid spend-only MCP (`https://imbawallet.com/mcp/spend`) with zero crypto-withdrawal endpoints
+  * Issues virtual Visa/Mastercard cards (Apple Pay/Google Pay, 3DS OTP), 150+ country travel eSIMs, ~20,000 gift cards, and KYT risk checks
+  * Works with Claude Code, Cursor, Windsurf, Codex CLI, and any MCP client
+  * Open source (MIT)
+
 *(Coming soon - Will include copilots for writing, data analysis, etc.)*
 
 ## Contributing
