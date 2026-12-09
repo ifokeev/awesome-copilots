@@ -207,7 +207,7 @@ A curated list of AI copilots and assistants across different domains. These too
 ### Career & Job Search
 
 * [Tivrin AI Job Copilot & MCP](https://github.com/Tivrin/tivrin-mcp-server) - AI career copilot, browser autofill extension, and public MCP server
-  * Connects Claude, Cursor, Windsurf, VS Code Copilot, and ChatGPT to 600,000+ direct-employer roles via zero-auth MCP (`https://tivrin.com/mcp/public`)
+  * Connects Claude, Cursor, Windsurf, VS Code Copilot, and ChatGPT to 500,000+ direct-employer roles across 28 global markets via zero-auth MCP (`https://tivrin.com/mcp/public`)
   * Autofills multi-step job applications across Workday, Greenhouse, Lever, Ashby, and company career sites in 1 click
   * Provides live employer-stated salary benchmarks and ATS resume-vs-JD scoring
   * Open-source MCP server, IDE skills pack, and automation workflows (MIT)
