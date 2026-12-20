@@ -38,6 +38,7 @@ A curated list of AI copilots and assistants across different domains. These too
   * Open source (Apache-2.0, 11.9k+ stars)
 
 * [OpenAI Codex CLI](https://github.com/openai/codex) - Lightweight coding agent for the terminal
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
   * Runs interactively or with prompt input
   * Scaffolds files, runs code in sandbox, installs dependencies
   * Requires OpenAI API key
